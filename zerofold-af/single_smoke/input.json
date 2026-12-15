@@ -1,0 +1,1 @@
+{"name":"single_smoke","modelSeeds":[42],"sequences":[{"protein":{"id":"A","sequence":"ACDEFGHIKLMNPQRSTVWYACDEFGHIKLMNPQRSTVWY","unpairedMsa":"","pairedMsa":"","templates":[]}}],"dialect":"alphafold3","version":1}

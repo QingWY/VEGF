@@ -1,3 +1,5 @@
+> 单链和双链的独立 Pixi 测试见 [环境构建与运行说明](single_smoke/README.md)。下文描述原始训练入口。
+
 # AF3 pairwise adapter
 
 `sh run_bh1.sh probe` extracts one AF3 feature vector; `sh run_bh1.sh af3`

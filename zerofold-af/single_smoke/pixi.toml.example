@@ -1,0 +1,24 @@
+[workspace]
+name = "single_smoke"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+version = "0.1.0"
+
+[system-requirements]
+libc = "2.34"
+
+[dependencies]
+python = "3.12.*"
+
+[pypi-dependencies]
+# bootstrap.sh checks out a pinned revision before Pixi resolves this path.
+alphafast = { path = "cache/alphafast" }
+jax = { version = "==0.8.1", extras = ["cuda12"] }
+jaxlib = "==0.8.1"
+numpy = "==2.5.1"
+tokamax = "==0.0.8"
+rdkit = "==2024.3.5"
+dm-haiku = "==0.0.16"
+
+[tasks]
+smoke = "bash run.sh"

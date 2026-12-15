@@ -14,3 +14,6 @@ data/
 datasets/
 .pixi-home/
 .pixi/
+
+# Standalone local Torch diagnostic, outside the AF3 project
+/pixi-torch-check/

@@ -1,0 +1,14 @@
+cache/
+*.log
+results.*/
+conda_output/
+
+# Local Pixi files reference machine-specific wheels and indexes.
+.pixi/
+pixi.toml
+pixi.lock
+*.whl
+*.bin
+*.bin.zst
+.env
+.gitattributes
