@@ -1,0 +1,17 @@
+# Generated embeddings, model weights, experiment outputs, logs and bytecode
+cache/
+results/
+reports/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.npy
+*.npz
+*.bin.zst
+
+# Local downloaded or derived research data
+data/
+datasets/
+.pixi-home/
+.pixi/
