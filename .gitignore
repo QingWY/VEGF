@@ -1,4 +1,4 @@
-# Generated embeddings, model weights, experiment outputs, logs and bytecode
+# Generated embeddings, model weights, experiment outputs and bytecode
 cache/
 results/
 reports/
@@ -9,11 +9,12 @@ __pycache__/
 *.npy
 *.npz
 
-# Local downloaded or derived research data
+# Local research data
 data/
 datasets/
+/data/training/pairwise_antibody_binding.csv.gz
+
+# Local environments
 .pixi-home/
 .pixi/
-
-# Standalone local Torch diagnostic, outside the AF3 project
 /pixi-torch-check/
